@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">Personal profile badge</title>
+  <desc id="desc">A geometric academic badge with initials and student number.</desc>
+  <rect width="640" height="640" rx="42" fill="#114b5f"/>
+  <circle cx="320" cy="250" r="132" fill="#e6f2ef"/>
+  <path d="M136 528c22-96 94-154 184-154s162 58 184 154" fill="#e6f2ef"/>
+  <path d="M174 124l146-56 146 56-146 56-146-56z" fill="#d69e2e"/>
+  <path d="M466 124v88" stroke="#d69e2e" stroke-width="18" stroke-linecap="round"/>
+  <text x="320" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" fill="#114b5f">ALK</text>
+  <text x="320" y="582" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#ffffff">202526090105</text>
+</svg>
